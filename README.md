@@ -1,6 +1,6 @@
 # Hi, I'm Noor 👋
 
-**Senior Product Marketing Manager - I was previously at TikTok where I was the first EU PMM hire leading GTM strategy across AI solutions, API integrations and Shopify app across EU and Asia markets. 
+Senior Product Marketing Manager - I was previously at TikTok where I was the first EU PMM hire leading GTM strategy across AI solutions, API integrations and Shopify app across EU and Asia markets. 
 
 I've spent nearly 8 years in product marketing across tech brands (TikTok, Virgin Media O2, eBay, Samsung). What I love most is taking  technical products and figuring out how to explain them in a way that actually makes sense to the people using them. Outside of work, I am building a podcast called [Not in My JD](https://notinmyjdpodcast.substack.com/).
 

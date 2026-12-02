@@ -9,7 +9,6 @@ I've spent nearly 8 years in product marketing across tech brands (TikTok, Virgi
 ### Currently
 
 - 🎙️ Launching **Not in My JD** with my co-host: conversations about all the work that happens outside people's job descriptions, across product, marketing, design and strategy
-- 🛠️ Building small tools for PMMs with AI, like a [Market Expansion Tool](https://github.com/noor-khan01/Market-Expansion-Tool-for-PMM) for working out where to launch next
 - ✍️ Writing on [Substack](https://notinmyjdpodcast.substack.com/) about the behind the scenes of building the podcast
 - 🌍 Learning languages (slowly, but getting there)
 
